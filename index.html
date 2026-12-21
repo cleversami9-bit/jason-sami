@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=40ae3825-7827-49c9-b563-c22d6914d739
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jason Sami — Websites for Aqaba businesses</title>
+<meta name="description" content="I build websites for businesses in Aqaba: English-first, fast on a phone, with photos, prices and a WhatsApp booking button. Live examples inside.">
+<meta property="og:title" content="Jason Sami — Websites for Aqaba businesses">
+<meta property="og:description" content="English-first websites for Aqaba businesses, with photos, prices and WhatsApp booking. Live examples inside.">
+<meta property="og:image" content="img/red-sea-catch.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d10'/%3E%3Ctext x='16' y='23' font-size='14' text-anchor='middle' fill='%23d9f27a' font-family='Helvetica'%3EJS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--panel:#12161b;--line:#242b33;--ink:#f2f4f3;--soft:#98a3ad;--lime:#d9f27a;--amber:#f0b45c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.g{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(11,13,16,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.01em}
+.brand .m{width:32px;height:32px;border-radius:8px;background:var(--lime);color:#0b0d10;display:grid;place-items:center;font-size:13px;font-weight:700}
+nav{display:flex;gap:26px;font-size:14px;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:8px;font-size:14px;font-weight:500;font-family:'Space Grotesk',sans-serif;transition:.22s}
+.btn-main{background:var(--lime);color:#0b0d10}
+.btn-main:hover{background:#e6ff9c;transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--soft)}
+.hero{padding:90px 0 70px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:700px;height:700px;right:-180px;top:-260px;background:radial-gradient(circle,rgba(217,242,122,.13),transparent 62%);pointer-events:none}
+.kick{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:26px;font-family:'Space Grotesk',sans-serif}
+.kick .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(217,242,122,.16)}
+.hero h1{font-size:clamp(40px,6.2vw,82px);max-width:17ch}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{margin:26px 0 34px;max-width:52ch;font-size:17px;line-height:1.75;color:var(--soft)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .stats{display:flex;gap:44px;margin-top:56px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+.hero .stats div{font-size:13px;color:var(--soft)}
+.hero .stats b{display:block;font-family:'Space Grotesk',sans-serif;font-size:26px;color:var(--ink);font-weight:600;margin-bottom:4px}
+section{padding:84px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:26px;margin-bottom:42px;flex-wrap:wrap}
+h2{font-size:clamp(30px,4.2vw,50px)}
+h2 em{font-style:normal;color:var(--lime)}
+.head p{max-width:40ch;font-size:15px;line-height:1.8;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);border-color:#3a4552;box-shadow:0 26px 60px rgba(0,0,0,.45)}
+.card .shot{position:relative;overflow:hidden;aspect-ratio:16/10;background:#000}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:.6s}
+.card:hover .shot img{transform:scale(1.04)}
+.card .meta{padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line)}
+.card .meta h3{font-size:19px;margin-bottom:5px}
+.card .meta span{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.card .go{font-family:'Space Grotesk',sans-serif;font-size:13.5px;color:var(--lime);white-space:nowrap;border-bottom:1px solid rgba(217,242,122,.4);padding-bottom:2px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.f{padding:26px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,rgba(217,242,122,.05),transparent)}
+.f .n{font-family:'Space Grotesk',sans-serif;font-size:12px;color:var(--lime);margin-bottom:14px}
+.f h3{font-size:17px;margin-bottom:9px}
+.f p{font-size:14px;line-height:1.75;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
+.step{border-top:1px solid var(--line);padding-top:22px}
+.step .num{font-family:'Space Grotesk',sans-serif;font-size:13px;color:var(--amber);margin-bottom:14px;letter-spacing:.14em}
+.step h3{font-size:20px;margin-bottom:10px}
+.step p{font-size:14.5px;line-height:1.8;color:var(--soft)}
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.about p{font-size:16px;line-height:1.85;color:var(--soft);margin-bottom:16px}
+.about .box{border:1px solid var(--line);border-radius:14px;padding:30px;background:var(--panel)}
+.about .box li{list-style:none;font-size:14.5px;color:var(--soft);padding:11px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}
+.about .box li:last-child{border-bottom:0}
+.about .box li::before{content:"✓";color:var(--lime)}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:56px;display:grid;grid-template-columns:1.25fr auto;gap:36px;align-items:center}
+.contact h2{margin-bottom:14px}
+.contact p{font-size:16px;line-height:1.8;color:var(--soft);max-width:48ch}
+.contact .ways{margin-top:22px;display:flex;gap:26px;flex-wrap:wrap;font-size:14.5px;color:var(--soft)}
+.contact .ways b{color:var(--ink);font-weight:500}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:13px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .grid,.feat,.steps,.about,.contact{grid-template-columns:1fr;gap:24px}
+ nav{display:none}
+ section{padding:60px 0}
+ .hero{padding:60px 0 40px}
+ .contact{padding:30px}
+}
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="m">JS</span>Jason Sami</a>
+    <nav><a href="#work">Work</a><a href="#what">What you get</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-main" href="https://wa.me/962790000000?text=Hi%20Jason%2C%20I%20saw%20your%20website%20work">Message me</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="kick"><span class="dot"></span>Aqaba, Jordan &middot; websites for local businesses</div>
+    <h1>A website that brings you <em>customers</em>, not just compliments.</h1>
+    <p>I build fast, English-first websites for restaurants, clinics and shops in Aqaba: real photos, real prices, and a WhatsApp button that turns a visitor into a booking. Delivered in two days.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hi%20Jason%2C%20I%27d%20like%20a%20website%20for%20my%20business">Talk on WhatsApp</a>
+      <a class="btn btn-ghost" href="#work">See live examples</a>
+    </div>
+    <div class="stats">
+      <div><b>9</b>live demo sites</div>
+      <div><b>2 days</b>from yes to live</div>
+      <div><b>0</b>monthly fees for hosting</div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Live <em>examples</em></h2>
+      </div>
+      <p>Nine complete sites, one for each kind of business in Aqaba. Click any of them: they are real, live pages you can open on your phone right now.</p>
+    </div>
+    <div class="grid">
+      <a class="card reveal" href="https://red-sea-catch.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/red-sea-catch.jpg" alt="Seafood restaurant website demo"></div>
+        <div class="meta"><div><h3>Seafood restaurant</h3><span>Menu &middot; gallery &middot; bookings</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://salt-and-sand-coffee.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/salt-and-sand-coffee.jpg" alt="Coffee shop website demo"></div>
+        <div class="meta"><div><h3>Coffee shop</h3><span>Story &middot; menu &middot; reservations</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://aqaba-smile-dental.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/aqaba-smile-dental.jpg" alt="Dental clinic website demo"></div>
+        <div class="meta"><div><h3>Dental clinic</h3><span>Services &middot; prices &middot; appointment</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://blue-horizon-divers.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/blue-horizon-divers.jpg" alt="Dive centre website demo"></div>
+        <div class="meta"><div><h3>Dive centre</h3><span>Trips &middot; courses &middot; booking</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://clear-view-optics.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/clear-view-optics.jpg" alt="Optical shop website demo"></div>
+        <div class="meta"><div><h3>Optical shop</h3><span>Collections &middot; eye test &middot; visit</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://lumen-beauty-studio.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/lumen-beauty-studio.jpg" alt="Beauty salon website demo"></div>
+        <div class="meta"><div><h3>Beauty salon</h3><span>Treatments &middot; prices &middot; appointments</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://golden-triangle-travel.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/golden-triangle-travel.jpg" alt="Travel agency website demo"></div>
+        <div class="meta"><div><h3>Travel agency</h3><span>Tours &middot; itineraries &middot; enquiries</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://levain-bakehouse.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/levain-bakehouse.jpg" alt="Bakery website demo"></div>
+        <div class="meta"><div><h3>Bakery</h3><span>Daily menu &middot; gallery &middot; orders</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+      <a class="card reveal" href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/car-rental.jpg" alt="Car rental website demo"></div>
+        <div class="meta"><div><h3>Car rental</h3><span>Fleet &middot; daily prices &middot; booking</span></div><span class="go">View demo &rarr;</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="what" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><h2>What you <em>get</em></h2></div>
+      <p>No monthly subscription, no confusing dashboard. A page that loads in under two seconds and tells a visitor what they need to know.</p>
+    </div>
+    <div class="feat">
+      <div class="f reveal"><div class="n">01</div><h3>English first</h3><p>Tourists search in English before they choose. Your menu, services and prices are in the language they read.</p></div>
+      <div class="f reveal"><div class="n">02</div><h3>Photos &amp; prices</h3><p>Your real food, your real rooms, your real prices. No stock photos pretending to be your shop.</p></div>
+      <div class="f reveal"><div class="n">03</div><h3>WhatsApp booking</h3><p>One tap and the customer is in your WhatsApp with the message already written. No forms to lose.</p></div>
+      <div class="f reveal"><div class="n">04</div><h3>Built for phones</h3><p>Most of your visitors arrive on a phone with one bar of signal. The site still loads fast.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><h2>How it <em>works</em></h2></div>
+      <p>Two days from the first message to a live site. You do not need to understand any of it.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">STEP 01</div><h3>We talk for ten minutes</h3><p>You send me your photos, your prices and what you want people to do when they land on the page.</p></div>
+      <div class="step reveal"><div class="num">STEP 02</div><h3>I build it</h3><p>You get a private link the same day. Tell me what to change, in Arabic or English, and I change it.</p></div>
+      <div class="step reveal"><div class="num">STEP 03</div><h3>It goes live</h3><p>Your own address, a Google listing to match, and a WhatsApp button that works. I show you how to update it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2>Who <em>I am</em></h2>
+      <p style="margin-top:20px">I am Jason Sami. I build websites for businesses in Aqaba, and I keep them small and fast on purpose: a page that loads, answers the visitor's question and gets them to message you.</p>
+      <p>I work in Arabic and English, I answer my own messages, and I do not disappear after the site goes live. If something breaks at 9pm on a Friday, you message me and I fix it.</p>
+    </div>
+    <div class="box reveal">
+      <ul>
+        <li>Fixed price agreed before we start</li>
+        <li>Live in two days, not two months</li>
+        <li>Works in Arabic and English</li>
+        <li>Hosting and domain explained in plain words</li>
+        <li>Free small changes for the first month</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2>Let us talk about <em>your</em> shop</h2>
+        <p>Send me a message with the name of your business and what you do. I will reply with an honest opinion about whether a website will help you, and what it would cost.</p>
+        <div class="ways">
+          <div><b>WhatsApp</b><br>+962 79 000 0000</div>
+          <div><b>Email</b><br>jason.sami.tawfik@gmail.com</div>
+          <div><b>Based in</b><br>Aqaba, Jordan</div>
+        </div>
+      </div>
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hi%20Jason%2C%20I%27d%20like%20a%20website%20for%20my%20business">Message me</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>&copy; 2026 Jason Sami &middot; Aqaba, Jordan</span><span>All nine demo sites are templates with placeholder contact details.</span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*60)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
