@@ -39,14 +39,6 @@ nav a:hover{color:var(--ink)}
 .hero::before{content:"";position:absolute;width:700px;height:700px;right:-180px;top:-260px;background:radial-gradient(circle,rgba(217,242,122,.13),transparent 62%);pointer-events:none}
 .kick{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:26px;font-family:'Space Grotesk',sans-serif}
 .kick .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(217,242,122,.16)}
-.hero .name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.01em;color:var(--ink);margin-bottom:16px;animation:nameIn .65s cubic-bezier(.2,.7,.2,1)}
-@keyframes nameIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.hero .name{animation:none}.coderain{display:none}}
-.hero .wrap{position:relative;z-index:1}
-.coderain{position:absolute;top:0;right:0;width:min(38%,520px);height:100%;display:flex;justify-content:space-between;pointer-events:none;z-index:0;overflow:hidden;
-  -webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 82%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 82%,transparent)}
-.coderain span{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:11.5px;line-height:2.2;color:rgba(217,242,122,.18);white-space:pre;animation:codefall linear infinite}
-@keyframes codefall{from{transform:translateY(-100%)}to{transform:translateY(100%)}}
 .hero h1{font-size:clamp(40px,6.2vw,82px);max-width:17ch}
 .hero h1 em{font-style:normal;color:var(--lime)}
 .hero p{margin:26px 0 34px;max-width:52ch;font-size:17px;line-height:1.75;color:var(--soft)}
@@ -74,12 +66,6 @@ h2 em{font-style:normal;color:var(--lime)}
 .f .n{font-family:'Space Grotesk',sans-serif;font-size:12px;color:var(--lime);margin-bottom:14px}
 .f h3{font-size:17px;margin-bottom:9px}
 .f p{font-size:14px;line-height:1.75;color:var(--soft)}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.proj{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
-.proj a{font-family:'Space Grotesk',sans-serif;font-size:12.5px;color:var(--lime);border-bottom:1px solid rgba(217,242,122,.4);padding-bottom:1px}
-.proj span{font-size:12.5px;color:var(--soft)}
-.reserved{margin-top:20px;border-style:dashed;background:none}
-.reserved p{color:#6f7a85}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
 .step{border-top:1px solid var(--line);padding-top:22px}
 .step .num{font-family:'Space Grotesk',sans-serif;font-size:13px;color:var(--amber);margin-bottom:14px;letter-spacing:.14em}
@@ -101,229 +87,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(22px);transition:.9s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:900px){
- .grid,.feat,.steps,.skills,.about,.contact{grid-template-columns:1fr;gap:24px}
+ .grid,.feat,.steps,.about,.contact{grid-template-columns:1fr;gap:24px}
  nav{display:none}
- .coderain{width:48%;height:72%;right:-8%;opacity:.34}
- .coderain span:nth-child(n+4){display:none}
  section{padding:60px 0}
  .hero{padding:60px 0 40px}
  .contact{padding:30px}
 }
 </style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 <header>
   <div class="wrap">
     <a class="brand" href="#top"><span class="m">JS</span>Jason Sami</a>
-    <nav><a href="#work">Work</a><a href="#skills">Skills</a><a href="#what">What you get</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
-    <a class="btn btn-main" href="https://wa.me/201270336839?text=Hi%20Jason%2C%20I%20saw%20your%20website%20work">Message me</a>
+    <nav><a href="#work">Work</a><a href="#what">What you get</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-main" href="https://wa.me/962790000000?text=Hi%20Jason%2C%20I%20saw%20your%20website%20work">Message me</a>
   </div>
 </header>
 
 <section class="hero" id="top">
-    <div class="coderain" aria-hidden="true">
-      <span style="animation-duration:62s;animation-delay:-8s">&lt;div class="hero"&gt;
-  &lt;h1&gt;Aqaba&lt;/h1&gt;
-  &lt;button class="btn"&gt;
-    WhatsApp
-  &lt;/button&gt;
-&lt;/div&gt;
-
-&lt;section id="work"&gt;
-&lt;div class="hero"&gt;
-  &lt;h1&gt;Aqaba&lt;/h1&gt;
-  &lt;button class="btn"&gt;
-    WhatsApp
-  &lt;/button&gt;
-&lt;/div&gt;
-
-&lt;section id="work"&gt;
-&lt;div class="hero"&gt;
-  &lt;h1&gt;Aqaba&lt;/h1&gt;
-  &lt;button class="btn"&gt;
-    WhatsApp
-  &lt;/button&gt;
-&lt;/div&gt;
-
-&lt;section id="work"&gt;
-&lt;div class="hero"&gt;
-  &lt;h1&gt;Aqaba&lt;/h1&gt;
-  &lt;button class="btn"&gt;
-    WhatsApp
-  &lt;/button&gt;
-&lt;/div&gt;
-
-&lt;section id="work"&gt;</span>
-      <span style="animation-duration:74s;animation-delay:-40s">const reply = await
-  wa.me(201270336839)
-
-if (visitor) {
-  book(visitor)
-}
-
-return reply
-const reply = await
-  wa.me(201270336839)
-
-if (visitor) {
-  book(visitor)
-}
-
-return reply
-const reply = await
-  wa.me(201270336839)
-
-if (visitor) {
-  book(visitor)
-}
-
-return reply
-const reply = await
-  wa.me(201270336839)
-
-if (visitor) {
-  book(visitor)
-}
-
-return reply</span>
-      <span style="animation-duration:68s;animation-delay:-24s">public class Page {
-  string City = "Aqaba";
-
-  void Build() {
-    Render();
-  }
-}
-public class Page {
-  string City = "Aqaba";
-
-  void Build() {
-    Render();
-  }
-}
-public class Page {
-  string City = "Aqaba";
-
-  void Build() {
-    Render();
-  }
-}
-public class Page {
-  string City = "Aqaba";
-
-  void Build() {
-    Render();
-  }
-}
-public class Page {
-  string City = "Aqaba";
-
-  void Build() {</span>
-      <span style="animation-duration:80s;animation-delay:-58s">SELECT name, price
-FROM services
-WHERE city = 'Aqaba'
-ORDER BY price;
-
--- 12 rows
-
-JOIN hours h
-SELECT name, price
-FROM services
-WHERE city = 'Aqaba'
-ORDER BY price;
-
--- 12 rows
-
-JOIN hours h
-SELECT name, price
-FROM services
-WHERE city = 'Aqaba'
-ORDER BY price;
-
--- 12 rows
-
-JOIN hours h
-SELECT name, price
-FROM services
-WHERE city = 'Aqaba'
-ORDER BY price;
-
--- 12 rows
-
-JOIN hours h</span>
-      <span style="animation-duration:70s;animation-delay:-16s">def build(site):
-    for s in site:
-        render(s)
-    return "live"
-
-build(demos)
-def build(site):
-    for s in site:
-        render(s)
-    return "live"
-
-build(demos)
-def build(site):
-    for s in site:
-        render(s)
-    return "live"
-
-build(demos)
-def build(site):
-    for s in site:
-        render(s)
-    return "live"
-
-build(demos)
-def build(site):
-    for s in site:
-        render(s)
-    return "live"
-
-build(demos)
-def build(site):
-    for s in site:</span>
-      <span style="animation-duration:66s;animation-delay:-50s">.card:hover {
-  transform: translateY(-5px);
-  border-color: #3a4552;
-}
-
-@media (max-width:900px)
-  .grid { 1fr }
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #3a4552;
-}
-
-@media (max-width:900px)
-  .grid { 1fr }
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #3a4552;
-}
-
-@media (max-width:900px)
-  .grid { 1fr }
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #3a4552;
-}
-
-@media (max-width:900px)
-  .grid { 1fr }
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #3a4552;
-}</span>
-    </div>
   <div class="wrap">
-    <div class="name">Jason Sami</div>
     <div class="kick"><span class="dot"></span>Aqaba, Jordan &middot; websites for local businesses</div>
     <h1>A website that brings you <em>customers</em>, not just compliments.</h1>
-    <p>I build fast, English-first websites for restaurants, clinics and shops in Aqaba: real photos, real prices, and a WhatsApp button that turns a visitor into a booking.</p>
+    <p>I build fast, English-first websites for restaurants, clinics and shops in Aqaba: real photos, real prices, and a WhatsApp button that turns a visitor into a booking. Delivered in two days.</p>
     <div class="cta">
-      <a class="btn btn-main" href="https://wa.me/201270336839?text=Hi%20Jason%2C%20I%27d%20like%20a%20website%20for%20my%20business">Talk on WhatsApp</a>
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hi%20Jason%2C%20I%27d%20like%20a%20website%20for%20my%20business">Talk on WhatsApp</a>
       <a class="btn btn-ghost" href="#work">See live examples</a>
+    </div>
+    <div class="stats">
+      <div><b>8</b>live demo sites</div>
+      <div><b>2 days</b>from yes to live</div>
+      <div><b>0</b>monthly fees for hosting</div>
     </div>
   </div>
 </section>
@@ -373,59 +166,10 @@ def build(site):
   </div>
 </section>
 
-
-<section id="skills" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><div><h2>Skills</h2></div>
-      <p>What I work with, and the projects that show it. Every project below is live, so you can open it and judge it yourself.</p>
-    </div>
-    <div class="skills">
-      <div class="f reveal"><div class="n">01</div><h3>Websites</h3><p>Designed and built end to end: structure, copy, photos, and a live address of its own.</p>
-        <div class="proj"><a href="https://red-sea-catch.netlify.app/" target="_blank" rel="noopener">Seafood restaurant</a>
-          <a href="https://salt-and-sand-coffee.netlify.app/" target="_blank" rel="noopener">Coffee shop</a>
-          <a href="https://aqaba-smile-dental.netlify.app/" target="_blank" rel="noopener">Dental clinic</a>
-          <a href="https://blue-horizon-divers.netlify.app/" target="_blank" rel="noopener">Dive centre</a>
-          <a href="https://clear-view-optics.netlify.app/" target="_blank" rel="noopener">Optical shop</a>
-          <a href="https://lumen-beauty-studio.netlify.app/" target="_blank" rel="noopener">Beauty salon</a>
-          <a href="https://golden-triangle-travel.netlify.app/" target="_blank" rel="noopener">Travel agency</a>
-          <a href="https://levain-bakehouse.netlify.app/" target="_blank" rel="noopener">Bakery</a>
-          <a href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">Car rental</a></div>
-      </div>
-      <div class="f reveal"><div class="n">02</div><h3>HTML, CSS and JavaScript</h3><p>Every demo is one hand-written page. No page builder, no plugin doing the work.</p>
-        <div class="proj"><span>All nine demos</span></div>
-      </div>
-      <div class="f reveal"><div class="n">03</div><h3>UI design</h3><p>Layout, type and colour chosen for the trade, not dropped in from a template.</p>
-        <div class="proj"><span>All nine demos</span></div>
-      </div>
-      <div class="f reveal"><div class="n">04</div><h3>C# and .NET</h3><p></p>
-        <div class="proj"><span>No public project yet</span></div>
-      </div>
-      <div class="f reveal"><div class="n">05</div><h3>Python</h3><p></p>
-        <div class="proj"><span>No public project yet</span></div>
-      </div>
-      <div class="f reveal"><div class="n">06</div><h3>SQL</h3><p></p>
-        <div class="proj"><span>No public project yet</span></div>
-      </div>
-      <div class="f reveal"><div class="n">07</div><h3>English copy</h3><p>Written in the language tourists search in, not translated from a template.</p>
-        <div class="proj"><span>All nine demos are English-first</span></div>
-      </div>
-      <div class="f reveal"><div class="n">08</div><h3>WhatsApp booking</h3><p>Every button opens WhatsApp with the message already written, so nothing gets lost in a form.</p>
-        <div class="proj"><span>All nine demos have one</span></div>
-      </div>
-      <div class="f reveal"><div class="n">09</div><h3>Booking forms</h3><p>A form that turns dates and a car into one ready-written WhatsApp message.</p>
-        <div class="proj"><a href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">Car rental</a></div>
-      </div>
-    </div>
-    <div class="f reveal reserved"><div class="n">TO COME</div><h3>LinkedIn and certificates</h3>
-      <p>This space is kept for my LinkedIn profile and my certificates. They will be listed here.</p>
-    </div>
-  </div>
-</section>
-
 <section id="what" style="padding-top:0">
   <div class="wrap">
     <div class="head"><div><h2>What you <em>get</em></h2></div>
-      <p>No monthly subscription, no confusing dashboard. A page that loads fast and tells a visitor what they need to know.</p>
+      <p>No monthly subscription, no confusing dashboard. A page that loads in under two seconds and tells a visitor what they need to know.</p>
     </div>
     <div class="feat">
       <div class="f reveal"><div class="n">01</div><h3>English first</h3><p>Tourists search in English before they choose. Your menu, services and prices are in the language they read.</p></div>
@@ -439,11 +183,11 @@ def build(site):
 <section id="how" style="padding-top:0">
   <div class="wrap">
     <div class="head"><div><h2>How it <em>works</em></h2></div>
-      <p>You do not need to understand any of it.</p>
+      <p>Two days from the first message to a live site. You do not need to understand any of it.</p>
     </div>
     <div class="steps">
-      <div class="step reveal"><div class="num">STEP 01</div><h3>We talk about your shop</h3><p>You send me your photos, your prices and what you want people to do when they land on the page.</p></div>
-      <div class="step reveal"><div class="num">STEP 02</div><h3>I build it</h3><p>You get a private link to look at. Tell me what to change, in Arabic or English, and I change it.</p></div>
+      <div class="step reveal"><div class="num">STEP 01</div><h3>We talk for ten minutes</h3><p>You send me your photos, your prices and what you want people to do when they land on the page.</p></div>
+      <div class="step reveal"><div class="num">STEP 02</div><h3>I build it</h3><p>You get a private link the same day. Tell me what to change, in Arabic or English, and I change it.</p></div>
       <div class="step reveal"><div class="num">STEP 03</div><h3>It goes live</h3><p>Your own address, a Google listing to match, and a WhatsApp button that works. I show you how to update it.</p></div>
     </div>
   </div>
@@ -459,9 +203,10 @@ def build(site):
     <div class="box reveal">
       <ul>
         <li>Fixed price agreed before we start</li>
+        <li>Live in two days, not two months</li>
         <li>Works in Arabic and English</li>
         <li>Hosting and domain explained in plain words</li>
-        <li>Small changes handled after it goes live</li>
+        <li>Free small changes for the first month</li>
       </ul>
     </div>
   </div>
@@ -474,12 +219,12 @@ def build(site):
         <h2>Let us talk about <em>your</em> shop</h2>
         <p>Send me a message with the name of your business and what you do. I will reply with an honest opinion about whether a website will help you, and what it would cost.</p>
         <div class="ways">
-          <div><b>WhatsApp</b><br>+20 127 033 6839</div>
+          <div><b>WhatsApp</b><br>+962 79 000 0000</div>
           <div><b>Email</b><br>jason.sami.tawfik@gmail.com</div>
           <div><b>Based in</b><br>Aqaba, Jordan</div>
         </div>
       </div>
-      <a class="btn btn-main" href="https://wa.me/201270336839?text=Hi%20Jason%2C%20I%27d%20like%20a%20website%20for%20my%20business">Message me</a>
+      <a class="btn btn-main" href="https://wa.me/962790000000?text=Hi%20Jason%2C%20I%27d%20like%20a%20website%20for%20my%20business">Message me</a>
     </div>
   </div>
 </section>
