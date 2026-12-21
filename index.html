@@ -41,7 +41,12 @@ nav a:hover{color:var(--ink)}
 .kick .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(217,242,122,.16)}
 .hero .name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.01em;color:var(--ink);margin-bottom:16px;animation:nameIn .65s cubic-bezier(.2,.7,.2,1)}
 @keyframes nameIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.hero .name{animation:none}}
+@media(prefers-reduced-motion:reduce){.hero .name{animation:none}.coderain{display:none}}
+.hero .wrap{position:relative;z-index:1}
+.coderain{position:absolute;top:0;right:0;width:min(38%,520px);height:100%;display:flex;justify-content:space-between;pointer-events:none;z-index:0;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 82%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 82%,transparent)}
+.coderain span{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:11.5px;line-height:2.2;color:rgba(217,242,122,.18);white-space:pre;animation:codefall linear infinite}
+@keyframes codefall{from{transform:translateY(-100%)}to{transform:translateY(100%)}}
 .hero h1{font-size:clamp(40px,6.2vw,82px);max-width:17ch}
 .hero h1 em{font-style:normal;color:var(--lime)}
 .hero p{margin:26px 0 34px;max-width:52ch;font-size:17px;line-height:1.75;color:var(--soft)}
@@ -98,11 +103,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:900px){
  .grid,.feat,.steps,.skills,.about,.contact{grid-template-columns:1fr;gap:24px}
  nav{display:none}
+ .coderain{width:40%;opacity:.6}
+ .coderain span:nth-child(n+4){display:none}
  section{padding:60px 0}
  .hero{padding:60px 0 40px}
  .contact{padding:30px}
 }
 </style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 <header>
@@ -114,6 +122,200 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </header>
 
 <section class="hero" id="top">
+    <div class="coderain" aria-hidden="true">
+      <span style="animation-duration:62s;animation-delay:-8s">&lt;div class="hero"&gt;
+  &lt;h1&gt;Aqaba&lt;/h1&gt;
+  &lt;button class="btn"&gt;
+    WhatsApp
+  &lt;/button&gt;
+&lt;/div&gt;
+
+&lt;section id="work"&gt;
+&lt;div class="hero"&gt;
+  &lt;h1&gt;Aqaba&lt;/h1&gt;
+  &lt;button class="btn"&gt;
+    WhatsApp
+  &lt;/button&gt;
+&lt;/div&gt;
+
+&lt;section id="work"&gt;
+&lt;div class="hero"&gt;
+  &lt;h1&gt;Aqaba&lt;/h1&gt;
+  &lt;button class="btn"&gt;
+    WhatsApp
+  &lt;/button&gt;
+&lt;/div&gt;
+
+&lt;section id="work"&gt;
+&lt;div class="hero"&gt;
+  &lt;h1&gt;Aqaba&lt;/h1&gt;
+  &lt;button class="btn"&gt;
+    WhatsApp
+  &lt;/button&gt;
+&lt;/div&gt;
+
+&lt;section id="work"&gt;</span>
+      <span style="animation-duration:74s;animation-delay:-40s">const reply = await
+  wa.me(201270336839)
+
+if (visitor) {
+  book(visitor)
+}
+
+return reply
+const reply = await
+  wa.me(201270336839)
+
+if (visitor) {
+  book(visitor)
+}
+
+return reply
+const reply = await
+  wa.me(201270336839)
+
+if (visitor) {
+  book(visitor)
+}
+
+return reply
+const reply = await
+  wa.me(201270336839)
+
+if (visitor) {
+  book(visitor)
+}
+
+return reply</span>
+      <span style="animation-duration:68s;animation-delay:-24s">public class Page {
+  string City = "Aqaba";
+
+  void Build() {
+    Render();
+  }
+}
+public class Page {
+  string City = "Aqaba";
+
+  void Build() {
+    Render();
+  }
+}
+public class Page {
+  string City = "Aqaba";
+
+  void Build() {
+    Render();
+  }
+}
+public class Page {
+  string City = "Aqaba";
+
+  void Build() {
+    Render();
+  }
+}
+public class Page {
+  string City = "Aqaba";
+
+  void Build() {</span>
+      <span style="animation-duration:80s;animation-delay:-58s">SELECT name, price
+FROM services
+WHERE city = 'Aqaba'
+ORDER BY price;
+
+-- 12 rows
+
+JOIN hours h
+SELECT name, price
+FROM services
+WHERE city = 'Aqaba'
+ORDER BY price;
+
+-- 12 rows
+
+JOIN hours h
+SELECT name, price
+FROM services
+WHERE city = 'Aqaba'
+ORDER BY price;
+
+-- 12 rows
+
+JOIN hours h
+SELECT name, price
+FROM services
+WHERE city = 'Aqaba'
+ORDER BY price;
+
+-- 12 rows
+
+JOIN hours h</span>
+      <span style="animation-duration:70s;animation-delay:-16s">def build(site):
+    for s in site:
+        render(s)
+    return "live"
+
+build(demos)
+def build(site):
+    for s in site:
+        render(s)
+    return "live"
+
+build(demos)
+def build(site):
+    for s in site:
+        render(s)
+    return "live"
+
+build(demos)
+def build(site):
+    for s in site:
+        render(s)
+    return "live"
+
+build(demos)
+def build(site):
+    for s in site:
+        render(s)
+    return "live"
+
+build(demos)
+def build(site):
+    for s in site:</span>
+      <span style="animation-duration:66s;animation-delay:-50s">.card:hover {
+  transform: translateY(-5px);
+  border-color: #3a4552;
+}
+
+@media (max-width:900px)
+  .grid { 1fr }
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3a4552;
+}
+
+@media (max-width:900px)
+  .grid { 1fr }
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3a4552;
+}
+
+@media (max-width:900px)
+  .grid { 1fr }
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3a4552;
+}
+
+@media (max-width:900px)
+  .grid { 1fr }
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3a4552;
+}</span>
+    </div>
   <div class="wrap">
     <div class="name">Jason Sami</div>
     <div class="kick"><span class="dot"></span>Aqaba, Jordan &middot; websites for local businesses</div>
