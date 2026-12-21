@@ -39,6 +39,9 @@ nav a:hover{color:var(--ink)}
 .hero::before{content:"";position:absolute;width:700px;height:700px;right:-180px;top:-260px;background:radial-gradient(circle,rgba(217,242,122,.13),transparent 62%);pointer-events:none}
 .kick{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:26px;font-family:'Space Grotesk',sans-serif}
 .kick .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(217,242,122,.16)}
+.hero .name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.01em;color:var(--ink);margin-bottom:16px;animation:nameIn .65s cubic-bezier(.2,.7,.2,1)}
+@keyframes nameIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero .name{animation:none}}
 .hero h1{font-size:clamp(40px,6.2vw,82px);max-width:17ch}
 .hero h1 em{font-style:normal;color:var(--lime)}
 .hero p{margin:26px 0 34px;max-width:52ch;font-size:17px;line-height:1.75;color:var(--soft)}
@@ -70,10 +73,8 @@ h2 em{font-style:normal;color:var(--lime)}
 .proj{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
 .proj a{font-family:'Space Grotesk',sans-serif;font-size:12.5px;color:var(--lime);border-bottom:1px solid rgba(217,242,122,.4);padding-bottom:1px}
 .proj span{font-size:12.5px;color:var(--soft)}
-.skills-strip{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;margin-top:20px}
-.skills-strip .f{display:flex;flex-direction:column}
-.skills-strip .f.hold{border-style:dashed;background:none}
-.skills-strip .f.hold p{color:#6f7a85}
+.reserved{margin-top:20px;border-style:dashed;background:none}
+.reserved p{color:#6f7a85}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
 .step{border-top:1px solid var(--line);padding-top:22px}
 .step .num{font-family:'Space Grotesk',sans-serif;font-size:13px;color:var(--amber);margin-bottom:14px;letter-spacing:.14em}
@@ -95,7 +96,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(22px);transition:.9s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:900px){
- .grid,.feat,.steps,.skills,.skills-strip,.about,.contact{grid-template-columns:1fr;gap:24px}
+ .grid,.feat,.steps,.skills,.about,.contact{grid-template-columns:1fr;gap:24px}
  nav{display:none}
  section{padding:60px 0}
  .hero{padding:60px 0 40px}
@@ -114,6 +115,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="hero" id="top">
   <div class="wrap">
+    <div class="name">Jason Sami</div>
     <div class="kick"><span class="dot"></span>Aqaba, Jordan &middot; websites for local businesses</div>
     <h1>A website that brings you <em>customers</em>, not just compliments.</h1>
     <p>I build fast, English-first websites for restaurants, clinics and shops in Aqaba: real photos, real prices, and a WhatsApp button that turns a visitor into a booking.</p>
@@ -173,12 +175,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="skills" style="padding-top:0">
   <div class="wrap">
     <div class="head"><div><h2>Skills</h2></div>
-      <p>What I actually do, and the work that shows it. Every project below is live, so you can open it and judge it yourself.</p>
+      <p>What I work with, and the projects that show it. Every project below is live, so you can open it and judge it yourself.</p>
     </div>
     <div class="skills">
       <div class="f reveal"><div class="n">01</div><h3>Websites</h3><p>Designed and built end to end: structure, copy, photos, and a live address of its own.</p>
-        <div class="proj">
-          <a href="https://red-sea-catch.netlify.app/" target="_blank" rel="noopener">Seafood restaurant</a>
+        <div class="proj"><a href="https://red-sea-catch.netlify.app/" target="_blank" rel="noopener">Seafood restaurant</a>
           <a href="https://salt-and-sand-coffee.netlify.app/" target="_blank" rel="noopener">Coffee shop</a>
           <a href="https://aqaba-smile-dental.netlify.app/" target="_blank" rel="noopener">Dental clinic</a>
           <a href="https://blue-horizon-divers.netlify.app/" target="_blank" rel="noopener">Dive centre</a>
@@ -186,41 +187,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <a href="https://lumen-beauty-studio.netlify.app/" target="_blank" rel="noopener">Beauty salon</a>
           <a href="https://golden-triangle-travel.netlify.app/" target="_blank" rel="noopener">Travel agency</a>
           <a href="https://levain-bakehouse.netlify.app/" target="_blank" rel="noopener">Bakery</a>
-          <a href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">Car rental</a>
-        </div>
+          <a href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">Car rental</a></div>
       </div>
-      <div class="f reveal"><div class="n">02</div><h3>English copy</h3><p>Written in the language tourists search in, not dropped in from a template.</p>
+      <div class="f reveal"><div class="n">02</div><h3>HTML, CSS and JavaScript</h3><p>Every demo is one hand-written page. No page builder, no plugin doing the work.</p>
+        <div class="proj"><span>All nine demos</span></div>
+      </div>
+      <div class="f reveal"><div class="n">03</div><h3>UI design</h3><p>Layout, type and colour chosen for the trade, not dropped in from a template.</p>
+        <div class="proj"><span>All nine demos</span></div>
+      </div>
+      <div class="f reveal"><div class="n">04</div><h3>C# and .NET</h3><p></p>
+        <div class="proj"><span>No public project yet</span></div>
+      </div>
+      <div class="f reveal"><div class="n">05</div><h3>Python</h3><p></p>
+        <div class="proj"><span>No public project yet</span></div>
+      </div>
+      <div class="f reveal"><div class="n">06</div><h3>SQL</h3><p></p>
+        <div class="proj"><span>No public project yet</span></div>
+      </div>
+      <div class="f reveal"><div class="n">07</div><h3>English copy</h3><p>Written in the language tourists search in, not translated from a template.</p>
         <div class="proj"><span>All nine demos are English-first</span></div>
       </div>
-      <div class="f reveal"><div class="n">03</div><h3>Photos and prices</h3><p>Real photos and real prices in dinars on the page, instead of a "contact us for prices".</p>
-        <div class="proj">
-          <a href="https://aqaba-smile-dental.netlify.app/" target="_blank" rel="noopener">Dental clinic</a>
-          <a href="https://blue-horizon-divers.netlify.app/" target="_blank" rel="noopener">Dive centre</a>
-          <a href="https://clear-view-optics.netlify.app/" target="_blank" rel="noopener">Optical shop</a>
-          <a href="https://levain-bakehouse.netlify.app/" target="_blank" rel="noopener">Bakery</a>
-          <a href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">Car rental</a>
-        </div>
-      </div>
-      <div class="f reveal"><div class="n">04</div><h3>WhatsApp booking</h3><p>Every button opens WhatsApp with the message already written, so nothing gets lost in a form.</p>
+      <div class="f reveal"><div class="n">08</div><h3>WhatsApp booking</h3><p>Every button opens WhatsApp with the message already written, so nothing gets lost in a form.</p>
         <div class="proj"><span>All nine demos have one</span></div>
       </div>
-      <div class="f reveal"><div class="n">05</div><h3>Booking forms</h3><p>A form that turns dates and a car into one ready-written WhatsApp message.</p>
+      <div class="f reveal"><div class="n">09</div><h3>Booking forms</h3><p>A form that turns dates and a car into one ready-written WhatsApp message.</p>
         <div class="proj"><a href="https://aqaba-drive.netlify.app/" target="_blank" rel="noopener">Car rental</a></div>
       </div>
-      <div class="f reveal"><div class="n">06</div><h3>Built for phones</h3><p>One page that opens fast on a phone with one bar of signal, with nothing to install.</p>
-        <div class="proj"><span>All nine demos are single pages</span></div>
-      </div>
     </div>
-    <div class="skills-strip">
-      <div class="f reveal"><div class="n">CODE AND TOOLS</div><h3>What I write it in</h3>
-        <p>The technical side behind the pages above.</p>
-        <div class="proj">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>C# and .NET</span><span>Python</span><span>SQL</span><span>UI design</span>
-        </div>
-      </div>
-      <div class="f reveal hold"><div class="n">TO COME</div><h3>LinkedIn and certificates</h3>
-        <p>This space is kept for my LinkedIn profile and my certificates. They will be listed here.</p>
-      </div>
+    <div class="f reveal reserved"><div class="n">TO COME</div><h3>LinkedIn and certificates</h3>
+      <p>This space is kept for my LinkedIn profile and my certificates. They will be listed here.</p>
     </div>
   </div>
 </section>
